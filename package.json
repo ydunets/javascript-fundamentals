@@ -1,0 +1,17 @@
+{
+  "name": "js-basics",
+  "version": "1.0.0",
+  "main": "context.js",
+  "scripts": {
+    "compile": "tsc",
+    "watch": "tsc -w",
+    "start": "tsx iterator_3.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "tsx": "^4.21.0"
+  }
+}
